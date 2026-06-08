@@ -1,0 +1,54 @@
+PRADEDAM DARBA
+--------------
+Pradinis sarasas
+Nr. Miestas           Valstybe
+1  Trakai              Lietuva        1  
+2  Madridas            Ispanija       1  
+3  Barselona           Ispanija       1  
+4  Roma                Italija        1  
+5  Paryzius            Prancuzija     1  
+6  Saragosa            Ispanija       1  
+7  Genuja              Italija        1  
+8  Tartu               Estija         1  
+9  Kudirkos Naumiestis Lietuva        1  
+10 Venecija            Italija        1  
+11 Naujoji Akmene      Lietuva        1  
+12 Sent Etjenas        Prancuzija     1  
+--------------
+Suskaiciuotas sarashas, kur valstybeje parodytas miestu sk.
+Nr.       Valstybe
+1  Lietuva        3  
+2  Ispanija       3  
+3  Italija        3  
+4  Prancuzija     2  
+5  Estija         1  
+--------------
+Atrinktos >=2 valstybes
+Nr.       Valstybe
+1  Lietuva        3  
+2  Ispanija       3  
+3  Italija        3  
+4  Prancuzija     2  
+--------------
+Rikiavimas 7 pradinio saraso
+Nr. Miestas           Valstybe
+1  Tartu               Estija         1  
+2  Barselona           Ispanija       1  
+3  Madridas            Ispanija       1  
+4  Saragosa            Ispanija       1  
+5  Genuja              Italija        1  
+6  Roma                Italija        1  
+7  Venecija            Italija        1  
+8  Kudirkos Naumiestis Lietuva        1  
+9  Naujoji Akmene      Lietuva        1  
+10 Trakai              Lietuva        1  
+11 Paryzius            Prancuzija     1  
+12 Sent Etjenas        Prancuzija     1  
+--------------
+Atrinktu valstybiu rikiavimas
+Nr.       Valstybe
+1  Prancuzija     2  
+2  Ispanija       3  
+3  Italija        3  
+4  Lietuva        3  
+--------------

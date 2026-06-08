@@ -1,0 +1,13 @@
+12
+4c Alexandras 12 30
+4a Nedas 3 	28
+4a Augustinas 5 30
+4a Danielius 2  29
+4c Tajus 0 	26
+4h Rapolas 0 	28
+4c Elvidas 1 	28
+4b Mantas 0 	28
+4b Laima 1 	30
+4h Rita 0 	27
+4a Robert 3 	26
+4a Saule 1 	30

@@ -1,0 +1,19 @@
+=  /// kintamojo verte/reiksme
+
+==  /// lygybe
+
+!=  /// nelygybe
+
+||  /// arba
+
+&&  /// ir
+
++=  /// n += k  |tas pats kaip| n = n + k
+
+-=  /// n -= k  |tas pats kaip| n = n - k
+
+*=  /// n *= k  |tas pats kaip| n = n * k
+
+/=  /// n /= k  |tas pats kaip| n = n / k
+
+%=  /// n %= k  |tas pats kaip| n = n % k
